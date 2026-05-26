@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <title>Shopleejunseo.com - Shop Acc VIP</title>
+    <style>
+        body { background: #0d0f13; color: #fff; font-family: sans-serif; padding: 10px; }
+        .box { background: #161a23; padding: 15px; border-radius: 12px; margin-bottom: 15px; border: 1px solid #ff4a4a; }
+        h3 { color: #ff4a4a; margin-top: 0; text-transform: uppercase; }
+        .btn { background: #ff4a4a; color: #fff; padding: 12px; width: 100%; border: none; border-radius: 6px; cursor: pointer; font-weight: bold; margin-bottom: 8px; transition: 0.3s; }
+        .btn:hover { opacity: 0.8; }
+        .lq-btn { background: #3498db; }
+        .ai-box { border: 2px solid #00ff75; padding: 15px; border-radius: 12px; }
+    </style>
+</head>
+<body>
+    <div style="text-align:center; margin-bottom: 20px;">
+        <h1 style="color:#ff4a4a;">SHOPLEEJUNSEO.COM</h1>
+        <p>Uy Tín - Chất Lượng - Giao Dịch Tự Động</p>
+    </div>
+
+    <div class="box">
+        <h3>🏦 Nạp Tiền & Hỗ Trợ</h3>
+        <p>• <b>KB Bank:</b> 1234-5678-90 (Lee Jun)</p>
+        <p>• <b>Toss Bank:</b> 1000-5678 (Lee Jun)</p>
+        <button class="btn" style="background:#4267B2;" onclick="window.open('https://facebook.com/yourprofile', '_blank')">Nhắn Facebook Hỗ Trợ Lỗi</button>
+    </div>
+
+    <div class="box">
+        <h3>🎡 Vòng Quay & Random</h3>
+        <button class="btn" style="background:#f1c40f; color:#000;" onclick="buy('Vòng quay KC')">🎡 Vòng Quay Kim Cương (5k Won)</button>
+        <button class="btn lq-btn" onclick="buy('Random LQ')">⚔️ Random LQ (10k-60k Won)</button>
+    </div>
+
+    <div class="box">
+        <h3>💎 Danh Mục Acc (Giá tốt nhất)</h3>
+        <button class="btn" onclick="buy('Acc FF 20k-2tr Won')">FF: 20k đến 2 triệu Won</button>
+        <button class="btn lq-btn" onclick="buy('Acc LQ 20k-2tr Won')">LQ: 20k đến 2 triệu Won</button>
+    </div>
+
+    <div class="ai-box">
+        <h3>🤖 Trợ Lý AI Shopleejunseo</h3>
+        <p id="reply">Chào Jun! Bạn muốn tư vấn gì hôm nay?</p>
+        <input type="text" id="msg" style="width:70%; padding:8px; border-radius:5px; border:none;">
+        <button onclick="aiChat()" style="padding:8px;">Gửi</button>
+    </div>
+
+    <script>
+    function buy(item) {
+        var zalo = "09xxxxxxx"; // Sửa số Zalo của bạn
+        window.open("https://zalo.me/" + zalo + "?text=Tôi muốn mua: " + item, "_blank");
+    }
+    function aiChat() {
+        var m = document.getElementById("msg").value.toLowerCase();
+        var r = document.getElementById("reply");
+        if(m.includes("lỗi")) r.innerText = "Bạn nhắn Facebook shop để được hỗ trợ 1-1 nhé!";
+        else if(m.includes("acc") || m.includes("mua")) r.innerText = "Shop có đủ Acc FF và LQ từ 20k đến 2tr Won. Bấm chọn mục trên nhé!";
+        else r.innerText = "Chào mừng bạn đến với Shopleejunseo.com, shop hỗ trợ nạp KB/Toss uy tín!";
+    }
+    </script>
+</body>
+</html>
